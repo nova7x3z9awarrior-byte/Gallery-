@@ -1,0 +1,6 @@
+{
+  "name": "My Gallery",
+  "description": "Fast dark-mode photo and video gallery with MediaStore indexing, Media3 video playback, albums, private vault, and in-app editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

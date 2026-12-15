@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">My Gallery</string>
+    <string name="tab_photos">Photos</string>
+    <string name="tab_albums">Albums</string>
+    <string name="tab_memories">Memories</string>
+    <string name="action_share">Share</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_more">More</string>
+    <string name="action_copy">Copy to Album</string>
+    <string name="action_move">Move to Album</string>
+    <string name="action_hide">Hide to Vault</string>
+    <string name="action_unhide">Unhide from Vault</string>
+    <string name="action_wallpaper">Use as Wallpaper</string>
+    <string name="action_details">Details</string>
+    <string name="permission_title">Access Your Photos &amp; Videos</string>
+    <string name="permission_subtitle">My Gallery indexes your device media locally for instant scrolling, albums, and smooth video playback. Nothing leaves your phone.</string>
+    <string name="permission_grant">Allow Access</string>
+    <string name="permission_settings">Open Settings</string>
+    <string name="vault_title">Private Vault</string>
+    <string name="recently_deleted_title">Recently Deleted</string>
+</resources>
