@@ -18,6 +18,8 @@ dependencyResolutionManagement {
   repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
   repositories {
     google()
+    // Maven Central fallback mirror helps avoid transient HTTP 429 responses.
+    maven { url = uri("https://repo1.maven.org/maven2") }
     mavenCentral()
   }
 }
