@@ -54,11 +54,8 @@ jobs:
       - name: Verify Gradle wrapper
         run: chmod +x ./gradlew
 
-      - name: Run unit tests
-        run: ./gradlew testDebugUnitTest --no-daemon
-
       - name: Assemble signed release APK
-        run: ./gradlew assembleRelease --no-daemon
+        run: ./gradlew assembleRelease --no-daemon --no-configuration-cache
 
       - name: Upload APK
         uses: actions/upload-artifact@v6
@@ -67,6 +64,9 @@ jobs:
           path: app/build/outputs/apk/release/*.apk
           if-no-files-found: error
           retention-days: 14
+
+      - name: Run unit tests
+        run: ./gradlew testDebugUnitTest --no-daemon --no-configuration-cache
 
       - name: Remove temporary signing key
         if: always()
